@@ -1,0 +1,13 @@
+"""
+This program assigns string variables to build and display
+the message: "It is raining cats and dogs."
+"""
+
+c = "cats."
+
+d = "dogs."
+
+s = "It is raining " + c + " and " + d
+
+# Print the final message to the screen
+print(s)
