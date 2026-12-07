@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="bRBEJHlmqWLliDciQBSL">
+    <mxGraphModel dx="793" dy="691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-3" edge="1" parent="1" source="SUtAlSBiKu4b4akUMtnT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SUtAlSBiKu4b4akUMtnT-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Start" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-5" edge="1" parent="1" source="SUtAlSBiKu4b4akUMtnT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SUtAlSBiKu4b4akUMtnT-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rounded=1;roundedPerimeter=1;" value="input areaCpde,&lt;div&gt;phoneNumber,&lt;/div&gt;&lt;div&gt;messagesSent&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-7" edge="1" parent="1" source="SUtAlSBiKu4b4akUMtnT-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SUtAlSBiKu4b4akUMtnT-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Calculate preTAxBill and totalBill" vertex="1">
+          <mxGeometry height="70" width="130" x="325" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-9" edge="1" parent="1" source="SUtAlSBiKu4b4akUMtnT-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SUtAlSBiKu4b4akUMtnT-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rounded=0;" value="Display:&lt;div&gt;Phone: (areaCode) phoneNumber&lt;/div&gt;&lt;div&gt;Messages: messagesSent&lt;/div&gt;&lt;div&gt;Bill Before Tax: $preTaxBill&lt;/div&gt;&lt;div&gt;Bill After Tax: $totalBill&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="280" x="250" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="SUtAlSBiKu4b4akUMtnT-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Stop" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="640" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
