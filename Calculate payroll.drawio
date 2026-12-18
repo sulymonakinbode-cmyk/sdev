@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="DZBh9o1xmAJkikRF-aUB">
+    <mxGraphModel dx="271" dy="133" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-5" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="J-KhCcNCLfY5IWyTOySH-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Start" vertex="1">
+          <mxGeometry height="70" width="120" x="340" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-8" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="J-KhCcNCLfY5IWyTOySH-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-4" parent="1" style="whiteSpace=wrap;html=1;" value="call calculatePayroll()" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="numHoursWorked &amp;lt;= 40.0?" vertex="1">
+          <mxGeometry height="100" width="175" x="312.5" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-9" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1081" as="geometry">
+            <mxPoint x="490" y="390" as="sourcePoint" />
+            <mxPoint x="592.5" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-10" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="390" as="sourcePoint" />
+            <mxPoint x="200" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="numRegularHours = numHoursWorked&lt;div&gt;numOvertimeHours = 0.0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="140" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="numRegularHours = 40.0&amp;nbsp;&lt;div&gt;numOvertimeHours = numHoursWorked - 40.0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="510" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="610" as="sourcePoint" />
+            <mxPoint x="200" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-14" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="610" as="sourcePoint" />
+            <mxPoint x="600" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-15" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="610" as="sourcePoint" />
+            <mxPoint x="600" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-16" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="680" as="sourcePoint" />
+            <mxPoint x="400" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-19" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="J-KhCcNCLfY5IWyTOySH-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Calc wage:&lt;div&gt;numRegularPay = numRegularHours * numHourlyRate&lt;/div&gt;&lt;div&gt;numOvertimePay = numOvertimeHours * (numHourlyrate * 1.5)&lt;/div&gt;&lt;div&gt;numGrossPay = numRegularPay + numOvertimePay&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="305" x="247.5" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-21" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="J-KhCcNCLfY5IWyTOySH-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-18" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Calc Taxes:&lt;div&gt;numStateTax = numGrossPay * 0.056&lt;/div&gt;&lt;div&gt;numFederalTax = numGrosspay * 0.079&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="305" x="247.5" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-23" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="J-KhCcNCLfY5IWyTOySH-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-20" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Calc Net Pay:&lt;div&gt;numNetPay = numGrossPay - (numStateTax + numFederalTax)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="305" x="247.5" y="1035" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-27" edge="1" parent="1" source="J-KhCcNCLfY5IWyTOySH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="J-KhCcNCLfY5IWyTOySH-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-22" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;div&gt;&lt;div&gt;numProcessedCount = numProcessedCount + 1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;numTotalRegularHours = numTotalRegularHours + numRegularHours&lt;div&gt;numTotalOvertimePay = numTotalOvertimeHours + numOvertimeHours&lt;/div&gt;&lt;div&gt;numTotalHours = numTotalHours + numHoursWorked&lt;/div&gt;&lt;div&gt;numTotalRegularPay = numTotalRegulaPay + numRegularPay&lt;/div&gt;&lt;div&gt;numTotalOvertimePay = numTotalOvertimePay + numOvertimePay&lt;/div&gt;&lt;div&gt;numTotalGrossPay = numTotalGrossPay + numGrossPay&lt;/div&gt;&lt;div&gt;numTotalStateTax = numTotalStateTax + numStateTax&lt;/div&gt;&lt;div&gt;numTotalFederalTax = numTotalFederalTax + numFederalTax&lt;/div&gt;&lt;div&gt;numTotalNetPay = numTotalNetPay + numNetPay&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="290" width="305" x="247.5" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="J-KhCcNCLfY5IWyTOySH-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Return" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="1510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
